@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: fortuna
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+
+  security:
+    user:
+      name: david
+      password: david
